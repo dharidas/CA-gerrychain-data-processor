@@ -1,0 +1,4 @@
+gerrychain
+geopandas
+matplotlib
+pandas
